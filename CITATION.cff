@@ -13,11 +13,9 @@ authors:
     given-names: "Burçin"
     affiliation: "CCB AI Solutions"
     orcid: "https://orcid.org/0000-0003-3551-9171"
-version: "1.0.2"
+version: "1.0.3"
 date-released: "2026-12-02"
-license:
-  - Apache-2.0
-  - CC-BY-4.0
+license: Apache-2.0
 repository-code: "https://github.com/ccb-ai-solutions/yz-saha-testi-2026"
 url: "https://github.com/ccb-ai-solutions/yz-saha-testi-2026"
 keywords:
