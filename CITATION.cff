@@ -9,17 +9,16 @@ abstract: >-
   capacity of a self-hosted server. 14 LLMs and 36 pipeline models on EVREN, OVHcloud AI Endpoints, Amazon
   Bedrock and a self-hosted 2x V100S server, measured 10-24 October 2026 (one guard model on 30 October).
 authors:
-  - name: "CCB AI Solutions"
-    website: "https://ccb-ai.com"
   - family-names: "Saraç"
     given-names: "Burçin"
-version: "1.0.1"
-date-released: "2026-11-04"
+    affiliation: "CCB AI Solutions"
+version: "1.0.2"
+date-released: "2026-12-02"
 license:
   - Apache-2.0
   - CC-BY-4.0
 repository-code: "https://github.com/ccb-ai-solutions/yz-saha-testi-2026"
-url: "https://ccb-ai.com"
+url: "https://github.com/ccb-ai-solutions/yz-saha-testi-2026"
 keywords:
   - Turkish
   - LLM
