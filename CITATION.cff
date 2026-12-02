@@ -12,6 +12,7 @@ authors:
   - family-names: "Saraç"
     given-names: "Burçin"
     affiliation: "CCB AI Solutions"
+    orcid: "https://orcid.org/0000-0003-3551-9171"
 version: "1.0.2"
 date-released: "2026-12-02"
 license:
